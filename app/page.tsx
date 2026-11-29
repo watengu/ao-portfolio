@@ -106,11 +106,6 @@ const MEDIA: LinkItem[] = [
     desc: "@coffeeman131313",
     href: "https://www.threads.net/@coffeeman131313",
   },
-  {
-    name: "X（リージェント）",
-    desc: "実験と記録 @Regent_ginza",
-    href: "https://x.com/Regent_ginza",
-  },
 ];
 
 const WORKS: PlainItem[] = [

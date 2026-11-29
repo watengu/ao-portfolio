@@ -1,4 +1,4 @@
 :HL["/ao-portfolio/_next/static/chunks/1qbfz31pqpw1g.css","style"]
 :HL["images/emblem.webp","image"]
 :HL["images/enaema-preview.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"dJNlaFJwYR_CBNyfOvyJ8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"XEClRxUNrY2ffxvq6zPbX"}
